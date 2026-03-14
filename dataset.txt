@@ -1,0 +1,5 @@
+Machine learning is a field of artificial intelligence
+Deep learning uses neural networks
+Python is widely used in data science
+Vector databases enable semantic search
+Artificial intelligence powers modern applications
